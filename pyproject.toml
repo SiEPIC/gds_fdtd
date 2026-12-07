@@ -50,7 +50,7 @@ gds-fdtd = "gds_fdtd.cli:main"
 # Keep that platform on the compatible 2.11 API until upstream removes the pin.
 tidy3d      = [
   "tidy3d>=2.12.2,<3; sys_platform != 'darwin' or platform_machine != 'x86_64'",
-  "tidy3d>=2.11.2,<2.12; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+  "tidy3d>=2.11.2,<2.14; sys_platform == 'darwin' and platform_machine == 'x86_64'",
   "cryptography>=50.0.2",
 ]
 gdsfactory  = ["gdsfactory>=9.45.0,<10"]
